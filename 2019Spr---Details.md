@@ -29,4 +29,4 @@ To create an asset bundle:
 * Open notepad.
 * `info.json`: {"\<bundle name\>.unity3d"} . _Save As_ "info.json" to the folder with the prefabs
 * `objects.json`: {"\<object name\>.prefab","\<object name\>.prefab",...} . _Save As_ "objects.json" to folder with prefabs.
-* Create asset bundles using Package Manager,
+* Create asset bundles as a WSA AssetBundle using Package Manager,
