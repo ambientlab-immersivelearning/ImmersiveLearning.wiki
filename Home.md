@@ -1,1 +1,3 @@
 Welcome to the ImmersiveLearning wiki!
+
+This wiki will be used to document the project when a team moves on from the project. At the end of the Spring 2019 semester, there were many decisions that were made which allow the application to work. Additionally, there were a lot of improvements that we still had in mind that would not have been possible in one semester. In the case that another team picks up the project, we hope that they will continue our work and that this wiki will help make that process go smoothly.
